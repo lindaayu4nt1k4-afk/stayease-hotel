@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StayEase | Pemesanan Hotel</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="#" class="logo">Stay<span>Ease.</span></a>
+
+      <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#hotel">Hotel</a>
+        <a href="#tentang">Tentang</a>
+      </nav>
+
+      <a href="#hotel" class="nav-button">Cari Hotel</a>
+    </header>
+
+    <main>
+      <section class="hero" id="beranda">
+        <div class="hero-content">
+          <p class="eyebrow">PENGALAMAN MENGINAP TERBAIK</p>
+          <h1>Temukan tempat<br />istirahat <em>sempurna.</em></h1>
+          <p class="hero-description">
+            Temukan hotel terbaik untuk perjalanan Anda. Pemesanan mudah,
+            nyaman, dan terpercaya.
+          </p>
+        </div>
+
+        <div class="search-panel">
+          <div class="field">
+            <label for="location">Lokasi</label>
+            <select id="location">
+              <option value="">Semua lokasi</option>
+              <option value="Surabaya">Surabaya</option>
+              <option value="Bali">Bali</option>
+              <option value="Jakarta">Jakarta</option>
+              <option value="Yogyakarta">Yogyakarta</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="checkin">Check-in</label>
+            <input type="date" id="checkin" />
+          </div>
+
+          <div class="field">
+            <label for="checkout">Check-out</label>
+            <input type="date" id="checkout" />
+          </div>
+
+          <div class="field">
+            <label for="guests">Jumlah tamu</label>
+            <select id="guests">
+              <option value="1">1 Tamu</option>
+              <option value="2" selected>2 Tamu</option>
+              <option value="3">3 Tamu</option>
+              <option value="4">4 Tamu</option>
+            </select>
+          </div>
+
+          <button class="search-button" id="searchBtn">Cari Hotel</button>
+        </div>
+      </section>
+
+      <!-- Keunggulan StayEase -->
+      <section class="features">
+        <div class="feature-item">
+          <div class="feature-icon">✦</div>
+          <div>
+            <h3>Hotel Berkualitas</h3>
+            <p>Pilihan hotel nyaman dan terpercaya.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">⌂</div>
+          <div>
+            <h3>Pemesanan Mudah</h3>
+            <p>Proses pemesanan cepat dan praktis.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">♡</div>
+          <div>
+            <h3>Kenyamanan Terbaik</h3>
+            <p>Temukan penginapan sesuai kebutuhan.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="hotel-section" id="hotel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PILIHAN TERBAIK</p>
+            <h2>Hotel pilihan untuk Anda</h2>
+            <p class="section-subtitle">
+              Temukan kenyamanan di setiap perjalanan.
+            </p>
+          </div>
+
+          <div class="filter">
+            <label for="sortPrice">Urutkan:</label>
+            <select id="sortPrice">
+              <option value="default">Rekomendasi</option>
+              <option value="low">Harga terendah</option>
+              <option value="high">Harga tertinggi</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="resultInfo" class="result-info"></p>
+        <div class="hotel-grid" id="hotelList"></div>
+      </section>
+
+      
+<!-- TENTANG STAYEASE -->
+<section class="about-section" id="tentang">
+  <p class="eyebrow">TENTANG STAYEASE</p>
+  <h2>Perjalanan nyaman dimulai dari sini.</h2>
+  <p>
+    StayEase merupakan website pemesanan hotel yang dirancang
+    untuk membantu pengguna menemukan hotel sesuai kebutuhan
+    dengan proses pencarian dan pemesanan yang sederhana.
+  </p>
+
+  <div class="about-photo">
+    <img
+        src="https://assets.the-bristol.com/1080/deluxeroomseaviewterraceroom306linenoptimized-919.webp"
+        alt="Kamar hotel elegan dengan tempat tidur"
+    >
+</div>
+
+  <div class="about-stats">
+    <div>
+      <h3>6+</h3>
+      <p>Pilihan Hotel</p>
+    </div>
+    <div>
+      <h3>4.8</h3>
+      <p>Rating Hotel</p>
+    </div>
+    <div>
+      <h3>100%</h3>
+      <p>Mudah Digunakan</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="testimonial-section">
+  <div class="testimonial-heading">
+    <p class="eyebrow">ULASAN PENGGUNA</p>
+    <h2>Apa Kata Mereka?</h2>
+    <p>Pengalaman menginap yang nyaman dimulai dari pilihan yang tepat.</p>
+  </div>
+
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p>
+        "Tampilan websitenya sangat menarik dan mudah digunakan.
+        Saya bisa melihat pilihan hotel dengan lebih praktis."
+      </p>
+      <div class="customer">
+        <div class="customer-avatar">A</div>
+        <div>
+          <h4>Andi Pratama</h4>
+          <small>Pengguna StayEase</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p>
+        "Informasi harga dan lokasi hotel sangat jelas.
+        Proses pemesanannya juga sederhana."
+      </p>
+      <div class="customer">
+        <div class="customer-avatar">S</div>
+        <div>
+          <h4>Siti Rahma</h4>
+          <small>Pengguna StayEase</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p>
+        "Desainnya elegan dan pilihan hotelnya menarik.
+        Website ini sangat mudah dipahami."
+      </p>
+      <div class="customer">
+        <div class="customer-avatar">R</div>
+        <div>
+          <h4>Rizky Maulana</h4>
+          <small>Pengguna StayEase</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER AJAKAN -->
+<section class="booking-banner">
+  <div>
+    <p class="eyebrow">MULAI PERJALANAN ANDA</p>
+    <h2>Temukan kenyamanan di setiap perjalanan.</h2>
+    <p>Pilih hotel favorit Anda dan rencanakan pengalaman menginap yang menyenangkan.</p>
+  </div>
+
+  <a href="#hotel" class="banner-button">Jelajahi Hotel →</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <a href="#beranda" class="logo">Stay<span>Ease.</span></a>
+      <p>
+        Temukan pengalaman menginap terbaik bersama StayEase.
+        Perjalanan nyaman dimulai dari pilihan yang tepat.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Navigasi</h3>
+      <a href="#beranda">Beranda</a>
+      <a href="#hotel">Daftar Hotel</a>
+      <a href="#tentang">Tentang Kami</a>
+    </div>
+
+    <div class="footer-links">
+      <h3>Layanan</h3>
+      <a href="#hotel">Cari Hotel</a>
+      <a href="#hotel">Pemesanan Hotel</a>
+      <a href="#tentang">Informasi Website</a>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Hubungi Kami</h3>
+      <p>Email: info@stayease.com</p>
+      <p>Telepon: 0800-123-456</p>
+      <p>Indonesia</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 StayEase. All Rights Reserved.</p>
+    <p>created by <a href="">lindaayuantika</a>.</p>
+  </div>
+</footer>
+
+    <!-- Modal pemesanan -->
+    <div class="modal-overlay" id="bookingModal">
+      <div class="modal">
+        <button class="close-modal" id="closeModal" aria-label="Tutup">
+          &times;
+        </button>
+        <p class="eyebrow">FORM PEMESANAN</p>
+        <h2>Pesan kamar hotel</h2>
+        <p id="selectedHotel" class="selected-hotel"></p>
+
+        <form id="bookingForm">
+          <input type="hidden" id="hotelId" />
+
+          <label for="customerName">Nama lengkap</label>
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Masukkan nama Anda"
+            required
+          />
+
+          <label for="customerEmail">Email</label>
+          <input
+            type="email"
+            id="customerEmail"
+            placeholder="nama@email.com"
+            required
+          />
+
+          <label for="bookingCheckin">Tanggal check-in</label>
+          <input type="date" id="bookingCheckin" required />
+
+          <label for="bookingCheckout">Tanggal check-out</label>
+          <input type="date" id="bookingCheckout" required />
+
+          <label for="bookingGuests">Jumlah tamu</label>
+          <select id="bookingGuests">
+            <option value="1">1 Tamu</option>
+            <option value="2" selected>2 Tamu</option>
+            <option value="3">3 Tamu</option>
+            <option value="4">4 Tamu</option>
+          </select>
+
+          <div class="price-summary">
+            <span>Estimasi total pembayaran</span>
+            <strong id="totalPrice">Rp0</strong>
+            <small id="nightInfo">Pilih tanggal menginap.</small>
+          </div>
+
+          <button type="submit" class="submit-button">
+            Konfirmasi Pemesanan
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
